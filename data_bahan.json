@@ -1,0 +1,2592 @@
+[
+  {
+    "no": 1,
+    "nama": "Air",
+    "satuan": "Liter",
+    "harga": 75.0,
+    "keterangan": ""
+  },
+  {
+    "no": 2,
+    "nama": "Air Kerja",
+    "satuan": "Liter",
+    "harga": 75.0,
+    "keterangan": ""
+  },
+  {
+    "no": 3,
+    "nama": "Air test (air bersih)",
+    "satuan": "m3",
+    "harga": 35000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 4,
+    "nama": "Air Bersih / PDAM",
+    "satuan": "Liter",
+    "harga": 3500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 5,
+    "nama": "Akustik 60 x 120",
+    "satuan": "Lembar",
+    "harga": 157440.0,
+    "keterangan": ""
+  },
+  {
+    "no": 6,
+    "nama": "Akustik ukuran 30 x 30 cm",
+    "satuan": "Lembar",
+    "harga": 42700.0,
+    "keterangan": ""
+  },
+  {
+    "no": 7,
+    "nama": "Akustik ukuran 30 x 60 cm",
+    "satuan": "Lembar",
+    "harga": 65450.0,
+    "keterangan": ""
+  },
+  {
+    "no": 8,
+    "nama": "Alang-alang",
+    "satuan": "Ikat",
+    "harga": 680.0,
+    "keterangan": ""
+  },
+  {
+    "no": 9,
+    "nama": "Aluminium Composite Panel",
+    "satuan": "Lbr",
+    "harga": 384810.0,
+    "keterangan": ""
+  },
+  {
+    "no": 10,
+    "nama": "Aluminium strip",
+    "satuan": "m",
+    "harga": 28930.0,
+    "keterangan": ""
+  },
+  {
+    "no": 11,
+    "nama": "Alumunium foil",
+    "satuan": "M2",
+    "harga": 32890.0,
+    "keterangan": ""
+  },
+  {
+    "no": 12,
+    "nama": "Alumunium gel  tbl 0,55",
+    "satuan": "Lbr",
+    "harga": 171100.0,
+    "keterangan": ""
+  },
+  {
+    "no": 13,
+    "nama": "Ampelas",
+    "satuan": "Lbr",
+    "harga": 8260.0,
+    "keterangan": ""
+  },
+  {
+    "no": 14,
+    "nama": "Asbes  semen",
+    "satuan": "m2",
+    "harga": 89600.0,
+    "keterangan": ""
+  },
+  {
+    "no": 15,
+    "nama": "Asbes gelombang 92x250",
+    "satuan": "Lbr",
+    "harga": 131610.0,
+    "keterangan": ""
+  },
+  {
+    "no": 16,
+    "nama": "Assesoris (perkuatan, las dll)",
+    "satuan": "Ls",
+    "harga": 50000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 17,
+    "nama": "Bahan bakar",
+    "satuan": "liter",
+    "harga": 12100.0,
+    "keterangan": ""
+  },
+  {
+    "no": 18,
+    "nama": "Bahan tambahan kimia",
+    "satuan": "Liter",
+    "harga": 56520.0,
+    "keterangan": ""
+  },
+  {
+    "no": 19,
+    "nama": "Baja ringan canai dingin C75",
+    "satuan": "kg",
+    "harga": 37500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 20,
+    "nama": "Baja strip (0,2 x 2) cm",
+    "satuan": "kg",
+    "harga": 14630.0,
+    "keterangan": ""
+  },
+  {
+    "no": 21,
+    "nama": "Baja tulangan",
+    "satuan": "Kg",
+    "harga": 20830.0,
+    "keterangan": ""
+  },
+  {
+    "no": 22,
+    "nama": "Bak cuci piring",
+    "satuan": "Unit",
+    "harga": 473000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 23,
+    "nama": "Bak fibreglass",
+    "satuan": "Unit",
+    "harga": 393600.0,
+    "keterangan": ""
+  },
+  {
+    "no": 24,
+    "nama": "Balok kayu kelas I",
+    "satuan": "m3",
+    "harga": 6500000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 25,
+    "nama": "Balok kayu kelas II",
+    "satuan": "m3",
+    "harga": 4410000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 26,
+    "nama": "Balok kayu, 6 x 12",
+    "satuan": "m3",
+    "harga": 5715000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 27,
+    "nama": "Bambu  diameter 6 - 8  / 600 cm",
+    "satuan": "Batang",
+    "harga": 22140.0,
+    "keterangan": ""
+  },
+  {
+    "no": 28,
+    "nama": "Bata  ringan tebal 7,5 cm",
+    "satuan": "bh",
+    "harga": 9000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 29,
+    "nama": "Bata berongga",
+    "satuan": "bh",
+    "harga": 1820.0,
+    "keterangan": ""
+  },
+  {
+    "no": 30,
+    "nama": "Bata merah",
+    "satuan": "Bh",
+    "harga": 1040.0,
+    "keterangan": ""
+  },
+  {
+    "no": 31,
+    "nama": "Bata pelapis Dinding 3cm x 7cm x 24cm",
+    "satuan": "Bh",
+    "harga": 840.0,
+    "keterangan": ""
+  },
+  {
+    "no": 32,
+    "nama": "Bata rooster",
+    "satuan": "Bh",
+    "harga": 860.0,
+    "keterangan": ""
+  },
+  {
+    "no": 33,
+    "nama": "Bathcuip",
+    "satuan": "Unit",
+    "harga": 3355000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 34,
+    "nama": "Batu belah",
+    "satuan": "m3",
+    "harga": 421500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 35,
+    "nama": "Batu gunung",
+    "satuan": "m3",
+    "harga": 421500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 36,
+    "nama": "Batu granit",
+    "satuan": "Kg",
+    "harga": 18750.0,
+    "keterangan": ""
+  },
+  {
+    "no": 37,
+    "nama": "Batu paras Dinding",
+    "satuan": "Bh",
+    "harga": 93600.0,
+    "keterangan": ""
+  },
+  {
+    "no": 38,
+    "nama": "Batu pecah",
+    "satuan": "m3",
+    "harga": 413000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 39,
+    "nama": "Batu traso",
+    "satuan": "Kg",
+    "harga": 2910.0,
+    "keterangan": ""
+  },
+  {
+    "no": 40,
+    "nama": "Baut (Srew driver)",
+    "satuan": "bh",
+    "harga": 540.0,
+    "keterangan": ""
+  },
+  {
+    "no": 41,
+    "nama": "Bentonite",
+    "satuan": "kg",
+    "harga": 5700.0,
+    "keterangan": ""
+  },
+  {
+    "no": 42,
+    "nama": "Besi angker dia 8",
+    "satuan": "Kg",
+    "harga": 16000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 43,
+    "nama": "Besi beton (polos/ulir)",
+    "satuan": "Kg",
+    "harga": 12920.0,
+    "keterangan": ""
+  },
+  {
+    "no": 44,
+    "nama": "Besi hollow 50.50.3",
+    "satuan": "Kg",
+    "harga": 37000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 45,
+    "nama": "Besi IWF",
+    "satuan": "Kg",
+    "harga": 9750.0,
+    "keterangan": ""
+  },
+  {
+    "no": 46,
+    "nama": "Besi lis kaca (1 x 1) cm",
+    "satuan": "m",
+    "harga": 54450.0,
+    "keterangan": ""
+  },
+  {
+    "no": 47,
+    "nama": "Besi plat baja",
+    "satuan": "Kg",
+    "harga": 11730.0,
+    "keterangan": ""
+  },
+  {
+    "no": 48,
+    "nama": "Besi Profil",
+    "satuan": "Kg",
+    "harga": 19350.0,
+    "keterangan": ""
+  },
+  {
+    "no": 49,
+    "nama": "Besi scuare tube",
+    "satuan": "m",
+    "harga": 33660.0,
+    "keterangan": ""
+  },
+  {
+    "no": 50,
+    "nama": "Besi siku L 30.30.3",
+    "satuan": "Kg",
+    "harga": 16890.0,
+    "keterangan": ""
+  },
+  {
+    "no": 51,
+    "nama": "Besi strip",
+    "satuan": "Kg",
+    "harga": 12500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 52,
+    "nama": "Beton 1:2:3",
+    "satuan": "M3",
+    "harga": 1464000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 53,
+    "nama": "Bilik bambu",
+    "satuan": "m2",
+    "harga": 92250.0,
+    "keterangan": ""
+  },
+  {
+    "no": 54,
+    "nama": "Bubung stel gel.",
+    "satuan": "Lbr",
+    "harga": 19520.0,
+    "keterangan": ""
+  },
+  {
+    "no": 55,
+    "nama": "Cat antara",
+    "satuan": "Kg",
+    "harga": 54900.0,
+    "keterangan": ""
+  },
+  {
+    "no": 56,
+    "nama": "Cat Besi",
+    "satuan": "Kg",
+    "harga": 58500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 57,
+    "nama": "Cat dasar Besi",
+    "satuan": "Kg",
+    "harga": 37200.0,
+    "keterangan": ""
+  },
+  {
+    "no": 58,
+    "nama": "Cat dasar Kayu",
+    "satuan": "Kg",
+    "harga": 39370.0,
+    "keterangan": ""
+  },
+  {
+    "no": 59,
+    "nama": "Cat dasar Tembok",
+    "satuan": "Kg",
+    "harga": 78650.0,
+    "keterangan": ""
+  },
+  {
+    "no": 60,
+    "nama": "Cat menie",
+    "satuan": "Kg",
+    "harga": 30750.0,
+    "keterangan": ""
+  },
+  {
+    "no": 61,
+    "nama": "Cat Penutup Kayu",
+    "satuan": "Kg",
+    "harga": 65000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 62,
+    "nama": "Cat Penutup Tembok",
+    "satuan": "Kg",
+    "harga": 40600.0,
+    "keterangan": ""
+  },
+  {
+    "no": 63,
+    "nama": "Closet duduk",
+    "satuan": "Unit",
+    "harga": 2825000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 64,
+    "nama": "Closet jongkok",
+    "satuan": "Unit",
+    "harga": 174000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 65,
+    "nama": "Dempul",
+    "satuan": "Kg",
+    "harga": 47340.0,
+    "keterangan": ""
+  },
+  {
+    "no": 66,
+    "nama": "dinding batu tempel hitam",
+    "satuan": "Bh",
+    "harga": 16500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 67,
+    "nama": "Dolken kayu Ø 8-10/400 cm",
+    "satuan": "Batang",
+    "harga": 31250.0,
+    "keterangan": ""
+  },
+  {
+    "no": 68,
+    "nama": "Door closer",
+    "satuan": "set",
+    "harga": 305000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 69,
+    "nama": "Door holder",
+    "satuan": "Bh",
+    "harga": 121250.0,
+    "keterangan": ""
+  },
+  {
+    "no": 70,
+    "nama": "Door stop",
+    "satuan": "Bh",
+    "harga": 114660.0,
+    "keterangan": ""
+  },
+  {
+    "no": 71,
+    "nama": "Dynabol dia 12 x 120 mm",
+    "satuan": "Bh",
+    "harga": 12500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 72,
+    "nama": "Engsel angin",
+    "satuan": "Bh",
+    "harga": 9600.0,
+    "keterangan": ""
+  },
+  {
+    "no": 73,
+    "nama": "Engsel kupu-kupu",
+    "satuan": "Bh",
+    "harga": 22800.0,
+    "keterangan": ""
+  },
+  {
+    "no": 74,
+    "nama": "Engsel pintu",
+    "satuan": "Bh",
+    "harga": 21420.0,
+    "keterangan": ""
+  },
+  {
+    "no": 75,
+    "nama": "Fhiser",
+    "satuan": "bh",
+    "harga": 700.0,
+    "keterangan": ""
+  },
+  {
+    "no": 76,
+    "nama": "Fitting Lampu",
+    "satuan": "bh",
+    "harga": 30500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 77,
+    "nama": "Floor drain",
+    "satuan": "Unit",
+    "harga": 280000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 78,
+    "nama": "Floor harderner",
+    "satuan": "Kg",
+    "harga": 4320.0,
+    "keterangan": ""
+  },
+  {
+    "no": 79,
+    "nama": "Formika",
+    "satuan": "Lembar",
+    "harga": 103500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 80,
+    "nama": "Genteng aspal",
+    "satuan": "Bh",
+    "harga": 3060.0,
+    "keterangan": ""
+  },
+  {
+    "no": 81,
+    "nama": "Genteng beton",
+    "satuan": "Bh",
+    "harga": 2920.0,
+    "keterangan": ""
+  },
+  {
+    "no": 82,
+    "nama": "Genteng bubung",
+    "satuan": "Bh",
+    "harga": 6150.0,
+    "keterangan": ""
+  },
+  {
+    "no": 83,
+    "nama": "Genteng kodok",
+    "satuan": "Bh",
+    "harga": 1790.0,
+    "keterangan": ""
+  },
+  {
+    "no": 84,
+    "nama": "Genteng metal",
+    "satuan": "Bh",
+    "harga": 43750.0,
+    "keterangan": ""
+  },
+  {
+    "no": 85,
+    "nama": "Genteng palentong",
+    "satuan": "Bh",
+    "harga": 2900.0,
+    "keterangan": ""
+  },
+  {
+    "no": 86,
+    "nama": "Gypsum board 9 mm (1200 x 2400 mm)",
+    "satuan": "Lembar",
+    "harga": 101790.0,
+    "keterangan": ""
+  },
+  {
+    "no": 87,
+    "nama": "HB-10",
+    "satuan": "Bh",
+    "harga": 7410.0,
+    "keterangan": ""
+  },
+  {
+    "no": 88,
+    "nama": "HB-15",
+    "satuan": "Bh",
+    "harga": 8260.0,
+    "keterangan": ""
+  },
+  {
+    "no": 89,
+    "nama": "HB-20",
+    "satuan": "Bh",
+    "harga": 12100.0,
+    "keterangan": ""
+  },
+  {
+    "no": 90,
+    "nama": "Ijuk",
+    "satuan": "m3",
+    "harga": 241500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 91,
+    "nama": "Jaring kawat baja dilas",
+    "satuan": "kg",
+    "harga": 13320.0,
+    "keterangan": ""
+  },
+  {
+    "no": 92,
+    "nama": "Jendela naco",
+    "satuan": "Bh",
+    "harga": 30140.0,
+    "keterangan": ""
+  },
+  {
+    "no": 93,
+    "nama": "Jendela nako (rangka + kaca 5 mm)",
+    "satuan": "m2",
+    "harga": 64350.0,
+    "keterangan": ""
+  },
+  {
+    "no": 94,
+    "nama": "Jet Pump",
+    "satuan": "Bh",
+    "harga": 660000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 95,
+    "nama": "Kabel NYM 3x2,5 mm2",
+    "satuan": "m",
+    "harga": 11600.0,
+    "keterangan": ""
+  },
+  {
+    "no": 96,
+    "nama": "Kaca   wireglassed 5mm",
+    "satuan": "m2",
+    "harga": 946700.0,
+    "keterangan": ""
+  },
+  {
+    "no": 97,
+    "nama": "Kaca buram  12 mm",
+    "satuan": "m2",
+    "harga": 165000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 98,
+    "nama": "Kaca cermin 5 mm",
+    "satuan": "m2",
+    "harga": 171570.0,
+    "keterangan": ""
+  },
+  {
+    "no": 99,
+    "nama": "Kaca cermin 8 mm",
+    "satuan": "m2",
+    "harga": 296100.0,
+    "keterangan": ""
+  },
+  {
+    "no": 100,
+    "nama": "Kaca patri 5mm",
+    "satuan": "m2",
+    "harga": 102850.0,
+    "keterangan": ""
+  },
+  {
+    "no": 101,
+    "nama": "Kaca polos",
+    "satuan": "m2",
+    "harga": 138600.0,
+    "keterangan": ""
+  },
+  {
+    "no": 102,
+    "nama": "Kaca tebal 3mm",
+    "satuan": "m2",
+    "harga": 112500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 103,
+    "nama": "Kaca tebal 5 mm",
+    "satuan": "m2",
+    "harga": 141600.0,
+    "keterangan": ""
+  },
+  {
+    "no": 104,
+    "nama": "Kaca tebal 8 mm",
+    "satuan": "m2",
+    "harga": 222040.0,
+    "keterangan": ""
+  },
+  {
+    "no": 105,
+    "nama": "Kait angin",
+    "satuan": "Bh",
+    "harga": 6600.0,
+    "keterangan": ""
+  },
+  {
+    "no": 106,
+    "nama": "Kalkarium",
+    "satuan": "Kg",
+    "harga": 5880.0,
+    "keterangan": ""
+  },
+  {
+    "no": 107,
+    "nama": "Kapur",
+    "satuan": "m3",
+    "harga": 448950.0,
+    "keterangan": ""
+  },
+  {
+    "no": 108,
+    "nama": "Kapur Pasang",
+    "satuan": "m3",
+    "harga": 529200.0,
+    "keterangan": ""
+  },
+  {
+    "no": 109,
+    "nama": "Kapur sirih",
+    "satuan": "Kg",
+    "harga": 16370.0,
+    "keterangan": ""
+  },
+  {
+    "no": 110,
+    "nama": "Kawat beton",
+    "satuan": "Kg",
+    "harga": 27260.0,
+    "keterangan": ""
+  },
+  {
+    "no": 111,
+    "nama": "Kawat BRC galvanis besi 8\"",
+    "satuan": "Lbr",
+    "harga": 980980.0,
+    "keterangan": ""
+  },
+  {
+    "no": 112,
+    "nama": "Kawat dia 4 mm",
+    "satuan": "kg",
+    "harga": 24800.0,
+    "keterangan": ""
+  },
+  {
+    "no": 113,
+    "nama": "Kawat duri",
+    "satuan": "M’",
+    "harga": 24800.0,
+    "keterangan": ""
+  },
+  {
+    "no": 114,
+    "nama": "Kawat Galvanis Q 3 mm",
+    "satuan": "Kg",
+    "harga": 130000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 115,
+    "nama": "Kawat jaring",
+    "satuan": "Lbr",
+    "harga": 134200.0,
+    "keterangan": ""
+  },
+  {
+    "no": 116,
+    "nama": "Kawat las",
+    "satuan": "Kg",
+    "harga": 56250.0,
+    "keterangan": ""
+  },
+  {
+    "no": 117,
+    "nama": "Kawat las listrik",
+    "satuan": "Kg",
+    "harga": 54900.0,
+    "keterangan": ""
+  },
+  {
+    "no": 118,
+    "nama": "Kawat nyamuk",
+    "satuan": "m2",
+    "harga": 13560.0,
+    "keterangan": ""
+  },
+  {
+    "no": 119,
+    "nama": "Kayu",
+    "satuan": "m3",
+    "harga": 6765000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 120,
+    "nama": "Kayu 5/7",
+    "satuan": "m3",
+    "harga": 6765000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 121,
+    "nama": "Kayu balok 5/7",
+    "satuan": "m3",
+    "harga": 6765000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 122,
+    "nama": "Kayu balok 5/7 kelas III",
+    "satuan": "m3",
+    "harga": 2646000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 123,
+    "nama": "Kayu balok borneo",
+    "satuan": "M3",
+    "harga": 4375000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 124,
+    "nama": "Kayu bekisting",
+    "satuan": "M2",
+    "harga": 1500000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 125,
+    "nama": "Kayu kaso 5/7",
+    "satuan": "m3",
+    "harga": 4375000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 126,
+    "nama": "Kayu kelas II",
+    "satuan": "m3",
+    "harga": 5500000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 127,
+    "nama": "Kayu kelas II balok",
+    "satuan": "M3",
+    "harga": 5500000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 128,
+    "nama": "Kayu kelas III",
+    "satuan": "m3",
+    "harga": 4500000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 129,
+    "nama": "Kayu kelas III (papan)",
+    "satuan": "m3",
+    "harga": 4500000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 130,
+    "nama": "Kayu papan",
+    "satuan": "m3",
+    "harga": 4500000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 131,
+    "nama": "Kayu papan 3/20",
+    "satuan": "m3",
+    "harga": 4165000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 132,
+    "nama": "Kayu Papan kelas I",
+    "satuan": "M3",
+    "harga": 7407750.0,
+    "keterangan": ""
+  },
+  {
+    "no": 133,
+    "nama": "Kayu Papan kelas II",
+    "satuan": "m3",
+    "harga": 4305000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 134,
+    "nama": "Kayu papan kelas III",
+    "satuan": "m3",
+    "harga": 3175000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 135,
+    "nama": "Kayu Ulin 10x10",
+    "satuan": "m3",
+    "harga": 6765000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 136,
+    "nama": "Kalang dan sunduk",
+    "satuan": "m3",
+    "harga": 6765000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 137,
+    "nama": "keramik artistik 10cm x 10cm atau 5cm x 20cm",
+    "satuan": "Bh",
+    "harga": 1900.0,
+    "keterangan": ""
+  },
+  {
+    "no": 138,
+    "nama": "keramik artistik 10cm x 20cm",
+    "satuan": "Bh",
+    "harga": 1900.0,
+    "keterangan": ""
+  },
+  {
+    "no": 139,
+    "nama": "keramik Dinding 10cm x 20cm",
+    "satuan": "Bh",
+    "harga": 2200.0,
+    "keterangan": ""
+  },
+  {
+    "no": 140,
+    "nama": "keramik Dinding 20cm x 20cm",
+    "satuan": "Bh",
+    "harga": 4200.0,
+    "keterangan": ""
+  },
+  {
+    "no": 141,
+    "nama": "Keramik Dinding artistik",
+    "satuan": "Bh",
+    "harga": 1900.0,
+    "keterangan": ""
+  },
+  {
+    "no": 142,
+    "nama": "keramik Dinding artistik  5cm x 20cm",
+    "satuan": "Bh",
+    "harga": 2200.0,
+    "keterangan": ""
+  },
+  {
+    "no": 143,
+    "nama": "Keramik mozaik ukuran 30cm x 30cm",
+    "satuan": "Bh",
+    "harga": 13560.0,
+    "keterangan": ""
+  },
+  {
+    "no": 144,
+    "nama": "Keramik ukuran 20cm x 20cm",
+    "satuan": "Bh",
+    "harga": 5000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 145,
+    "nama": "keramik ukuran 30cm x 30cm",
+    "satuan": "Bh",
+    "harga": 7500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 146,
+    "nama": "keramik ukuran 33cm x 33cm",
+    "satuan": "Bh",
+    "harga": 9000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 147,
+    "nama": "Kerikil m3",
+    "satuan": "m3",
+    "harga": 600000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 148,
+    "nama": "Kerikil kg",
+    "satuan": "kg",
+    "harga": 444.44444444444446,
+    "keterangan": ""
+  },
+  {
+    "no": 149,
+    "nama": "Kerikil (Maks  30 mm) m3",
+    "satuan": "m3",
+    "harga": 600000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 150,
+    "nama": "Kerikil (Maks  30 mm) kg",
+    "satuan": "kg",
+    "harga": 444.44444444444446,
+    "keterangan": ""
+  },
+  {
+    "no": 151,
+    "nama": "Klem Pipa",
+    "satuan": "bh",
+    "harga": 1860.0,
+    "keterangan": ""
+  },
+  {
+    "no": 152,
+    "nama": "Klem Pipa Listrik",
+    "satuan": "bh",
+    "harga": 940.0,
+    "keterangan": ""
+  },
+  {
+    "no": 153,
+    "nama": "Kolom Benton Pracetak",
+    "satuan": "Batang",
+    "harga": 237890.0,
+    "keterangan": ""
+  },
+  {
+    "no": 154,
+    "nama": "Koral",
+    "satuan": "m3",
+    "harga": 600000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 155,
+    "nama": "Koral beton",
+    "satuan": "m3",
+    "harga": 600000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 156,
+    "nama": "Kran air",
+    "satuan": "M",
+    "harga": 31500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 157,
+    "nama": "Kuas",
+    "satuan": "Bh",
+    "harga": 20740.0,
+    "keterangan": ""
+  },
+  {
+    "no": 158,
+    "nama": "Kunci lemari",
+    "satuan": "Set",
+    "harga": 15120.0,
+    "keterangan": ""
+  },
+  {
+    "no": 159,
+    "nama": "Kunci silinder",
+    "satuan": "Bh",
+    "harga": 87750.0,
+    "keterangan": ""
+  },
+  {
+    "no": 160,
+    "nama": "Kunci slot",
+    "satuan": "Bh",
+    "harga": 62500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 161,
+    "nama": "Kunci tanam",
+    "satuan": "Bh",
+    "harga": 130000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 162,
+    "nama": "Kunci tanam antik",
+    "satuan": "Bh",
+    "harga": 315000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 163,
+    "nama": "Kunci tanam biasa",
+    "satuan": "Bh",
+    "harga": 159900.0,
+    "keterangan": ""
+  },
+  {
+    "no": 164,
+    "nama": "Kunci tanam KM",
+    "satuan": "Bh",
+    "harga": 58500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 165,
+    "nama": "L.Bow",
+    "satuan": "bh",
+    "harga": 12300.0,
+    "keterangan": ""
+  },
+  {
+    "no": 166,
+    "nama": "lantai karpet",
+    "satuan": "m2",
+    "harga": 500000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 167,
+    "nama": "Lantai kerja tebal 10cm",
+    "satuan": "m3",
+    "harga": 945000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 168,
+    "nama": "Las Dop",
+    "satuan": "bh",
+    "harga": 1190.0,
+    "keterangan": ""
+  },
+  {
+    "no": 169,
+    "nama": "Lem Kayu/Karet",
+    "satuan": "Kg",
+    "harga": 15210.0,
+    "keterangan": ""
+  },
+  {
+    "no": 170,
+    "nama": "Lem Putih",
+    "satuan": "Kg",
+    "harga": 19050.0,
+    "keterangan": ""
+  },
+  {
+    "no": 171,
+    "nama": "List gypsum profil",
+    "satuan": "m",
+    "harga": 15000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 172,
+    "nama": "List kayu 2/4",
+    "satuan": "m3",
+    "harga": 5995000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 173,
+    "nama": "List kayu profil",
+    "satuan": "m",
+    "harga": 3510.0,
+    "keterangan": ""
+  },
+  {
+    "no": 174,
+    "nama": "marmer Dinding 100cm x 100cm",
+    "satuan": "Bh",
+    "harga": 69020.0,
+    "keterangan": ""
+  },
+  {
+    "no": 175,
+    "nama": "marmer ukuran 100cm x 100cm",
+    "satuan": "Bh",
+    "harga": 69020.0,
+    "keterangan": ""
+  },
+  {
+    "no": 176,
+    "nama": "MCB-BOX",
+    "satuan": "Bh",
+    "harga": 250000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 177,
+    "nama": "Meni besi",
+    "satuan": "Liter",
+    "harga": 35100.0,
+    "keterangan": ""
+  },
+  {
+    "no": 178,
+    "nama": "Menie A",
+    "satuan": "Kg",
+    "harga": 38080.0,
+    "keterangan": ""
+  },
+  {
+    "no": 179,
+    "nama": "Menie B",
+    "satuan": "Kg",
+    "harga": 45360.0,
+    "keterangan": ""
+  },
+  {
+    "no": 180,
+    "nama": "Menie besi",
+    "satuan": "Kg",
+    "harga": 34290.0,
+    "keterangan": ""
+  },
+  {
+    "no": 181,
+    "nama": "Minyak bekisting",
+    "satuan": "Liter",
+    "harga": 7310.0,
+    "keterangan": ""
+  },
+  {
+    "no": 182,
+    "nama": "Minyak pelumas",
+    "satuan": "Liter",
+    "harga": 12400.0,
+    "keterangan": ""
+  },
+  {
+    "no": 183,
+    "nama": "Mongkok (Listrik)",
+    "satuan": "bh",
+    "harga": 1850.0,
+    "keterangan": ""
+  },
+  {
+    "no": 184,
+    "nama": "Mortar siap pakai",
+    "satuan": "Kg",
+    "harga": 13970.0,
+    "keterangan": ""
+  },
+  {
+    "no": 185,
+    "nama": "Nok genteng aspal",
+    "satuan": "Bh",
+    "harga": 30500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 186,
+    "nama": "Nok genteng beton",
+    "satuan": "Bh",
+    "harga": 18750.0,
+    "keterangan": ""
+  },
+  {
+    "no": 187,
+    "nama": "Nok genteng metal",
+    "satuan": "Bh",
+    "harga": 92130.0,
+    "keterangan": ""
+  },
+  {
+    "no": 188,
+    "nama": "Nok paten 92cm",
+    "satuan": "Lbr",
+    "harga": 46480.0,
+    "keterangan": ""
+  },
+  {
+    "no": 189,
+    "nama": "Nok standar 40x18",
+    "satuan": "Bh",
+    "harga": 6600.0,
+    "keterangan": ""
+  },
+  {
+    "no": 190,
+    "nama": "Nozzle",
+    "satuan": "Bh",
+    "harga": 37000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 191,
+    "nama": "Oli",
+    "satuan": "liter",
+    "harga": 44450.0,
+    "keterangan": ""
+  },
+  {
+    "no": 192,
+    "nama": "Paku 2”-3”",
+    "satuan": "Kg",
+    "harga": 27970.0,
+    "keterangan": ""
+  },
+  {
+    "no": 193,
+    "nama": "Paku 5  - 10 cm",
+    "satuan": "kg",
+    "harga": 27970.0,
+    "keterangan": ""
+  },
+  {
+    "no": 194,
+    "nama": "Paku 5 - 12 cm",
+    "satuan": "kg",
+    "harga": 27970.0,
+    "keterangan": ""
+  },
+  {
+    "no": 195,
+    "nama": "Paku biasa",
+    "satuan": "Kg",
+    "harga": 27970.0,
+    "keterangan": ""
+  },
+  {
+    "no": 196,
+    "nama": "Paku biasa ½”-1”",
+    "satuan": "Kg",
+    "harga": 27730.0,
+    "keterangan": ""
+  },
+  {
+    "no": 197,
+    "nama": "Paku biasa 2” - 5”",
+    "satuan": "Kg",
+    "harga": 27500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 198,
+    "nama": "Paku hak panj 15cm",
+    "satuan": "Kg",
+    "harga": 13860.0,
+    "keterangan": ""
+  },
+  {
+    "no": 199,
+    "nama": "Paku pancing 6x23",
+    "satuan": "Kg",
+    "harga": 14760.0,
+    "keterangan": ""
+  },
+  {
+    "no": 200,
+    "nama": "Paku skrup",
+    "satuan": "buah",
+    "harga": 840.0,
+    "keterangan": ""
+  },
+  {
+    "no": 201,
+    "nama": "Paku tripleks",
+    "satuan": "kg",
+    "harga": 22140.0,
+    "keterangan": ""
+  },
+  {
+    "no": 202,
+    "nama": "Panel Beton Pracetak",
+    "satuan": "Lbr",
+    "harga": 178500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 203,
+    "nama": "Parquet kayu",
+    "satuan": "m2",
+    "harga": 16660.0,
+    "keterangan": ""
+  },
+  {
+    "no": 204,
+    "nama": "Parquet kayu gymfloor",
+    "satuan": "m2",
+    "harga": 365400.0,
+    "keterangan": ""
+  },
+  {
+    "no": 205,
+    "nama": "Pasir beton m3",
+    "satuan": "m3",
+    "harga": 350000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 206,
+    "nama": "Pasir beton kg",
+    "satuan": "kg",
+    "harga": 250.0,
+    "keterangan": ""
+  },
+  {
+    "no": 207,
+    "nama": "Pasir pasang",
+    "satuan": "m3",
+    "harga": 253510.0,
+    "keterangan": ""
+  },
+  {
+    "no": 208,
+    "nama": "Pasir urug",
+    "satuan": "M3",
+    "harga": 300990.0,
+    "keterangan": ""
+  },
+  {
+    "no": 209,
+    "nama": "Paving block  8 cm berwarna",
+    "satuan": "M2",
+    "harga": 139700.0,
+    "keterangan": ""
+  },
+  {
+    "no": 210,
+    "nama": "Paving block 6 cm",
+    "satuan": "M2",
+    "harga": 155250.0,
+    "keterangan": ""
+  },
+  {
+    "no": 211,
+    "nama": "Paving block 6cm berwarna",
+    "satuan": "M2",
+    "harga": 165100.0,
+    "keterangan": ""
+  },
+  {
+    "no": 212,
+    "nama": "Paving block 8 cm natural",
+    "satuan": "M2",
+    "harga": 3900.0,
+    "keterangan": ""
+  },
+  {
+    "no": 213,
+    "nama": "Pengeboran",
+    "satuan": "M'",
+    "harga": 300000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 214,
+    "nama": "Pengelasan",
+    "satuan": "cm",
+    "harga": 5490.0,
+    "keterangan": ""
+  },
+  {
+    "no": 215,
+    "nama": "Pengencer",
+    "satuan": "Kg",
+    "harga": 42000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 216,
+    "nama": "Penjaga jarak bekisting / spacer",
+    "satuan": "Buah",
+    "harga": 25000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 217,
+    "nama": "Perancah kayu",
+    "satuan": "m3",
+    "harga": 1633500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 218,
+    "nama": "Phenol film 12mm",
+    "satuan": "Lbr",
+    "harga": 255000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 219,
+    "nama": "Pintu alluminium",
+    "satuan": "m",
+    "harga": 571500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 220,
+    "nama": "Pintu gulung besi",
+    "satuan": "m2",
+    "harga": 676500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 221,
+    "nama": "Pintu lipat",
+    "satuan": "m2",
+    "harga": 630000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 238,
+    "nama": "Pipa Beton",
+    "satuan": "Bh",
+    "harga": 64900.0,
+    "keterangan": ""
+  },
+  {
+    "no": 239,
+    "nama": "Pipa Conduit",
+    "satuan": "M'",
+    "harga": 6140.0,
+    "keterangan": ""
+  },
+  {
+    "no": 255,
+    "nama": "Pipa galvanis ½”",
+    "satuan": "M",
+    "harga": 30000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 256,
+    "nama": "Pipa galvanis 1”",
+    "satuan": "M",
+    "harga": 35000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 257,
+    "nama": "Pipa galvanis 11/2”",
+    "satuan": "M",
+    "harga": 79350.0,
+    "keterangan": ""
+  },
+  {
+    "no": 258,
+    "nama": "Pipa galvanis 3/4”",
+    "satuan": "M",
+    "harga": 32000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 259,
+    "nama": "Pipa galvanis 3”",
+    "satuan": "M",
+    "harga": 235750.0,
+    "keterangan": ""
+  },
+  {
+    "no": 260,
+    "nama": "Pipa galvanis 4”",
+    "satuan": "M",
+    "harga": 448500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 295,
+    "nama": "Pipa listrik  5/8”",
+    "satuan": "btg",
+    "harga": 15380.0,
+    "keterangan": ""
+  },
+  {
+    "no": 308,
+    "nama": "Pipa PVC 1/2”",
+    "satuan": "M",
+    "harga": 6300.0,
+    "keterangan": ""
+  },
+  {
+    "no": 309,
+    "nama": "Pipa PVC 1”",
+    "satuan": "M",
+    "harga": 11200.0,
+    "keterangan": ""
+  },
+  {
+    "no": 310,
+    "nama": "Pipa PVC 11/2”",
+    "satuan": "M",
+    "harga": 19500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 311,
+    "nama": "Pipa PVC 2”",
+    "satuan": "M",
+    "harga": 25000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 312,
+    "nama": "Pipa PVC 21/2”",
+    "satuan": "M",
+    "harga": 36500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 313,
+    "nama": "Pipa PVC 3/4”",
+    "satuan": "M",
+    "harga": 8300.0,
+    "keterangan": ""
+  },
+  {
+    "no": 314,
+    "nama": "Pipa PVC 3”",
+    "satuan": "M",
+    "harga": 50000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 315,
+    "nama": "Pipa PVC 4”",
+    "satuan": "M",
+    "harga": 66000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 332,
+    "nama": "Pipa tanah",
+    "satuan": "Bh",
+    "harga": 57200.0,
+    "keterangan": ""
+  },
+  {
+    "no": 333,
+    "nama": "Plafond  PVC (setara Shunda Plafon, Flat Gloss Half Silver)",
+    "satuan": "m2",
+    "harga": 131890.0,
+    "keterangan": ""
+  },
+  {
+    "no": 334,
+    "nama": "Plamuur",
+    "satuan": "Kg",
+    "harga": 22000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 335,
+    "nama": "Plastic aerator",
+    "satuan": "Bh",
+    "harga": 44100.0,
+    "keterangan": ""
+  },
+  {
+    "no": 336,
+    "nama": "Plint internal cove artistik 5cm x 5cm x 20cm",
+    "satuan": "Bh",
+    "harga": 5360.0,
+    "keterangan": ""
+  },
+  {
+    "no": 337,
+    "nama": "Plint keramik ukuran 10cm x 10cm",
+    "satuan": "Bh",
+    "harga": 6440.0,
+    "keterangan": ""
+  },
+  {
+    "no": 338,
+    "nama": "Plint keramik ukuran 10cm x 20cm",
+    "satuan": "Bh",
+    "harga": 8130.0,
+    "keterangan": ""
+  },
+  {
+    "no": 339,
+    "nama": "Plint keramik ukuran 5cm x 20cm",
+    "satuan": "Bh",
+    "harga": 5630.0,
+    "keterangan": ""
+  },
+  {
+    "no": 340,
+    "nama": "Plint ubin granit ukuran 10cm x 30cm",
+    "satuan": "Bh",
+    "harga": 15730.0,
+    "keterangan": ""
+  },
+  {
+    "no": 341,
+    "nama": "Plint ubin granit ukuran 10cm x 40cm",
+    "satuan": "Bh",
+    "harga": 17780.0,
+    "keterangan": ""
+  },
+  {
+    "no": 342,
+    "nama": "Plint ubin Pc abu-abu ukuran 10cm x 30cm",
+    "satuan": "Bh",
+    "harga": 6300.0,
+    "keterangan": ""
+  },
+  {
+    "no": 343,
+    "nama": "Plint ubin Pc abu-abu ukuran 10cm x 40cm",
+    "satuan": "Bh",
+    "harga": 7080.0,
+    "keterangan": ""
+  },
+  {
+    "no": 344,
+    "nama": "Plint ubin Pc abu-abu ukuran 15cm x 20cm",
+    "satuan": "Bh",
+    "harga": 7540.0,
+    "keterangan": ""
+  },
+  {
+    "no": 345,
+    "nama": "Plint ubin teralux kerang ukuran 10cm x 30cm",
+    "satuan": "Bh",
+    "harga": 7040.0,
+    "keterangan": ""
+  },
+  {
+    "no": 346,
+    "nama": "Plint ubin teralux kerang ukuran 10cm x 40cm",
+    "satuan": "Bh",
+    "harga": 8120.0,
+    "keterangan": ""
+  },
+  {
+    "no": 347,
+    "nama": "Plint ubin teralux marmer ukuran 10cm x 30cm",
+    "satuan": "Bh",
+    "harga": 17500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 348,
+    "nama": "Plint ubin teralux marmer ukuran 10cm x 40cm",
+    "satuan": "Bh",
+    "harga": 18000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 349,
+    "nama": "plint ubin teralux marmer ukuran 10cm x 60cm",
+    "satuan": "Bh",
+    "harga": 19040.0,
+    "keterangan": ""
+  },
+  {
+    "no": 350,
+    "nama": "Plint ubin teraso ukuran 10cm x 30cm",
+    "satuan": "Bh",
+    "harga": 5950.0,
+    "keterangan": ""
+  },
+  {
+    "no": 351,
+    "nama": "Plint ubin teraso ukuran 10cm x 40cm",
+    "satuan": "Bh",
+    "harga": 8400.0,
+    "keterangan": ""
+  },
+  {
+    "no": 352,
+    "nama": "Plint ubin warna ukuran 10cm x 20cm",
+    "satuan": "Bh",
+    "harga": 5090.0,
+    "keterangan": ""
+  },
+  {
+    "no": 353,
+    "nama": "Plint ubin warna ukuran 10cm x 30cm",
+    "satuan": "Bh",
+    "harga": 5700.0,
+    "keterangan": ""
+  },
+  {
+    "no": 354,
+    "nama": "Plint ubin warna ukuran 10cm x 40cm",
+    "satuan": "Bh",
+    "harga": 7870.0,
+    "keterangan": ""
+  },
+  {
+    "no": 355,
+    "nama": "plint vynil 15cm x 30cm",
+    "satuan": "Bh",
+    "harga": 28750.0,
+    "keterangan": ""
+  },
+  {
+    "no": 356,
+    "nama": "Plywood 4 mm",
+    "satuan": "Lbr",
+    "harga": 78000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 357,
+    "nama": "Plywood 6 mm",
+    "satuan": "Lbr",
+    "harga": 86000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 358,
+    "nama": "Plywood 9 mm",
+    "satuan": "Lbr",
+    "harga": 135000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 359,
+    "nama": "Politur",
+    "satuan": "L",
+    "harga": 44100.0,
+    "keterangan": ""
+  },
+  {
+    "no": 360,
+    "nama": "Politur jadi",
+    "satuan": "L",
+    "harga": 55000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 361,
+    "nama": "Pompa Transfer 200 Lpm ( 3 Lps )",
+    "satuan": "Bh",
+    "harga": 3800000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 362,
+    "nama": "Porselen 11x11",
+    "satuan": "bh",
+    "harga": 8260.0,
+    "keterangan": ""
+  },
+  {
+    "no": 363,
+    "nama": "Porselen Dinding 10x20",
+    "satuan": "Bh",
+    "harga": 5900.0,
+    "keterangan": ""
+  },
+  {
+    "no": 364,
+    "nama": "Porselen Dinding 11x11",
+    "satuan": "Bh",
+    "harga": 7200.0,
+    "keterangan": ""
+  },
+  {
+    "no": 365,
+    "nama": "Porselen Dinding 20x20",
+    "satuan": "Bh",
+    "harga": 8750.0,
+    "keterangan": ""
+  },
+  {
+    "no": 366,
+    "nama": "Profil Allum\"T\"",
+    "satuan": "m",
+    "harga": 14520.0,
+    "keterangan": ""
+  },
+  {
+    "no": 367,
+    "nama": "Profil alluminium",
+    "satuan": "m",
+    "harga": 20000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 368,
+    "nama": "Profil kaca",
+    "satuan": "m",
+    "harga": 65000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 369,
+    "nama": "Ramset",
+    "satuan": "Buah",
+    "harga": 350.0,
+    "keterangan": ""
+  },
+  {
+    "no": 370,
+    "nama": "Rangka metal hollow 40.40.2 mm",
+    "satuan": "M1",
+    "harga": 57500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 371,
+    "nama": "Rel pintu sorong",
+    "satuan": "Set",
+    "harga": 238000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 372,
+    "nama": "Reng (3 x 4) cm",
+    "satuan": "m3",
+    "harga": 4500000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 373,
+    "nama": "Reng 2 x 3 cm",
+    "satuan": "m3",
+    "harga": 3456000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 374,
+    "nama": "Reng Canai Dingin",
+    "satuan": "M'",
+    "harga": 11000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 375,
+    "nama": "Residu",
+    "satuan": "Liter",
+    "harga": 10370.0,
+    "keterangan": ""
+  },
+  {
+    "no": 376,
+    "nama": "Residu atau ter",
+    "satuan": "L",
+    "harga": 10370.0,
+    "keterangan": ""
+  },
+  {
+    "no": 377,
+    "nama": "Rolling dor alluminium",
+    "satuan": "m2",
+    "harga": 608400.0,
+    "keterangan": ""
+  },
+  {
+    "no": 378,
+    "nama": "Rooflight 90x180",
+    "satuan": "Lbr",
+    "harga": 144000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 379,
+    "nama": "Sabun",
+    "satuan": "Kg",
+    "harga": 13000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 380,
+    "nama": "Saklar ganda",
+    "satuan": "bh",
+    "harga": 33500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 381,
+    "nama": "Saklar tunggal",
+    "satuan": "bh",
+    "harga": 27500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 382,
+    "nama": "Screening",
+    "satuan": "Kg",
+    "harga": 3050.0,
+    "keterangan": ""
+  },
+  {
+    "no": 383,
+    "nama": "Screw",
+    "satuan": "bh",
+    "harga": 600.0,
+    "keterangan": ""
+  },
+  {
+    "no": 384,
+    "nama": "Sealant",
+    "satuan": "Tube",
+    "harga": 45000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 385,
+    "nama": "Sealtape",
+    "satuan": "Buah",
+    "harga": 4060.0,
+    "keterangan": ""
+  },
+  {
+    "no": 386,
+    "nama": "Sealtape Listrik",
+    "satuan": "bh",
+    "harga": 310.0,
+    "keterangan": ""
+  },
+  {
+    "no": 387,
+    "nama": "Semen grout",
+    "satuan": "Kg",
+    "harga": 1920.0,
+    "keterangan": ""
+  },
+  {
+    "no": 388,
+    "nama": "Semen Merah",
+    "satuan": "Kg",
+    "harga": 2460.0,
+    "keterangan": ""
+  },
+  {
+    "no": 389,
+    "nama": "Semen mortar Acian",
+    "satuan": "Kg",
+    "harga": 2330.0,
+    "keterangan": ""
+  },
+  {
+    "no": 390,
+    "nama": "Semen mortar pasangan",
+    "satuan": "Kg",
+    "harga": 2330.0,
+    "keterangan": ""
+  },
+  {
+    "no": 391,
+    "nama": "Semen portland",
+    "satuan": "Kg",
+    "harga": 1880.0,
+    "keterangan": ""
+  },
+  {
+    "no": 392,
+    "nama": "Semen Warna",
+    "satuan": "Kg",
+    "harga": 2460.0,
+    "keterangan": ""
+  },
+  {
+    "no": 393,
+    "nama": "Seng gelombang",
+    "satuan": "Lbr",
+    "harga": 63500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 394,
+    "nama": "Seng plat",
+    "satuan": "Lbr",
+    "harga": 33000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 395,
+    "nama": "Sirap kayu",
+    "satuan": "Bh",
+    "harga": 12000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 396,
+    "nama": "Sirtu",
+    "satuan": "m3",
+    "harga": 274850.0,
+    "keterangan": ""
+  },
+  {
+    "no": 397,
+    "nama": "Skrup fixer",
+    "satuan": "buah",
+    "harga": 200.0,
+    "keterangan": ""
+  },
+  {
+    "no": 398,
+    "nama": "Socket Pipa",
+    "satuan": "bh",
+    "harga": 16520.0,
+    "keterangan": ""
+  },
+  {
+    "no": 399,
+    "nama": "Soda api",
+    "satuan": "Kg",
+    "harga": 50850.0,
+    "keterangan": ""
+  },
+  {
+    "no": 400,
+    "nama": "Solar",
+    "satuan": "L",
+    "harga": 10540.0,
+    "keterangan": ""
+  },
+  {
+    "no": 401,
+    "nama": "Spring knip",
+    "satuan": "Bh",
+    "harga": 8850.0,
+    "keterangan": ""
+  },
+  {
+    "no": 402,
+    "nama": "Stop kontak",
+    "satuan": "Bh",
+    "harga": 37250.0,
+    "keterangan": ""
+  },
+  {
+    "no": 403,
+    "nama": "Strorox - 100",
+    "satuan": "kg",
+    "harga": 52700.0,
+    "keterangan": ""
+  },
+  {
+    "no": 404,
+    "nama": "Sunscreen alluminium",
+    "satuan": "m2",
+    "harga": 292500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 405,
+    "nama": "Talang / Jurai Canai Dingin",
+    "satuan": "M'",
+    "harga": 50400.0,
+    "keterangan": ""
+  },
+  {
+    "no": 406,
+    "nama": "Tali ijuk",
+    "satuan": "Kg",
+    "harga": 25510.0,
+    "keterangan": ""
+  },
+  {
+    "no": 407,
+    "nama": "Tanah Liat",
+    "satuan": "m3",
+    "harga": 40000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 408,
+    "nama": "Teak oil",
+    "satuan": "L",
+    "harga": 20460.0,
+    "keterangan": ""
+  },
+  {
+    "no": 409,
+    "nama": "Teakwood 4 mm 90 x 220 cm",
+    "satuan": "Lembar",
+    "harga": 73080.0,
+    "keterangan": ""
+  },
+  {
+    "no": 410,
+    "nama": "Teakwood 4 mm, 120 x 240",
+    "satuan": "Lembar",
+    "harga": 81900.0,
+    "keterangan": ""
+  },
+  {
+    "no": 411,
+    "nama": "Tee Doos",
+    "satuan": "bh",
+    "harga": 1770.0,
+    "keterangan": ""
+  },
+  {
+    "no": 426,
+    "nama": "Teraso cor di tempat, tebal 3cm",
+    "satuan": "M3",
+    "harga": 5400.0,
+    "keterangan": ""
+  },
+  {
+    "no": 427,
+    "nama": "Tiang GIP dia. 50 mm ( 2'' )",
+    "satuan": "m",
+    "harga": 132250.0,
+    "keterangan": ""
+  },
+  {
+    "no": 428,
+    "nama": "Tripleks",
+    "satuan": "Lembar",
+    "harga": 46990.0,
+    "keterangan": ""
+  },
+  {
+    "no": 429,
+    "nama": "ubin granit  ukuran 30cm x30cm",
+    "satuan": "Bh",
+    "harga": 19840.0,
+    "keterangan": ""
+  },
+  {
+    "no": 430,
+    "nama": "ubin granit  ukuran 40cm x40cm",
+    "satuan": "Bh",
+    "harga": 24600.0,
+    "keterangan": ""
+  },
+  {
+    "no": 431,
+    "nama": "Ubin keramik",
+    "satuan": "Bh",
+    "harga": 17700.0,
+    "keterangan": ""
+  },
+  {
+    "no": 432,
+    "nama": "ubin PC abu-abu ukuran 20cm x20 cm",
+    "satuan": "Bh",
+    "harga": 3630.0,
+    "keterangan": ""
+  },
+  {
+    "no": 433,
+    "nama": "ubin PC abu-abu ukuran 30cm x30 cm",
+    "satuan": "Bh",
+    "harga": 5180.0,
+    "keterangan": ""
+  },
+  {
+    "no": 434,
+    "nama": "ubin PC abu-abu ukuran 40cm x40cm",
+    "satuan": "Bh",
+    "harga": 7380.0,
+    "keterangan": ""
+  },
+  {
+    "no": 435,
+    "nama": "Ubin porselen",
+    "satuan": "Bh",
+    "harga": 7740.0,
+    "keterangan": ""
+  },
+  {
+    "no": 436,
+    "nama": "ubin teralux  marmer ukuran 40cm x40cm",
+    "satuan": "Bh",
+    "harga": 13800.0,
+    "keterangan": ""
+  },
+  {
+    "no": 437,
+    "nama": "ubin teralux  ukuran 30cm x30cm",
+    "satuan": "Bh",
+    "harga": 17360.0,
+    "keterangan": ""
+  },
+  {
+    "no": 438,
+    "nama": "ubin teralux marmer ukuran 30cm x30cm",
+    "satuan": "Bh",
+    "harga": 39780.0,
+    "keterangan": ""
+  },
+  {
+    "no": 439,
+    "nama": "ubin teralux marmer ukuran 40cm x40cm",
+    "satuan": "Bh",
+    "harga": 41040.0,
+    "keterangan": ""
+  },
+  {
+    "no": 440,
+    "nama": "ubin teralux marmer ukuran 60cm x60cm",
+    "satuan": "Bh",
+    "harga": 55800.0,
+    "keterangan": ""
+  },
+  {
+    "no": 441,
+    "nama": "ubin teraso  ukuran 30cm x30cm",
+    "satuan": "Bh",
+    "harga": 16200.0,
+    "keterangan": ""
+  },
+  {
+    "no": 442,
+    "nama": "ubin teraso  ukuran 40cm x40cm",
+    "satuan": "Bh",
+    "harga": 19380.0,
+    "keterangan": ""
+  },
+  {
+    "no": 443,
+    "nama": "ubin warna  ukuran 20cm x20cm",
+    "satuan": "Bh",
+    "harga": 14260.0,
+    "keterangan": ""
+  },
+  {
+    "no": 444,
+    "nama": "ubin warna  ukuran 30cm x30cm",
+    "satuan": "Bh",
+    "harga": 15750.0,
+    "keterangan": ""
+  },
+  {
+    "no": 445,
+    "nama": "ubin warna  ukuran 40cm x40 cm",
+    "satuan": "Bh",
+    "harga": 17980.0,
+    "keterangan": ""
+  },
+  {
+    "no": 446,
+    "nama": "underlayer (pelapis bawah karpet)",
+    "satuan": "m2",
+    "harga": 35060.0,
+    "keterangan": ""
+  },
+  {
+    "no": 447,
+    "nama": "Urinoir",
+    "satuan": "Unit",
+    "harga": 1652000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 462,
+    "nama": "Venetians blinds dan vertical blinds (tirai)",
+    "satuan": "M2",
+    "harga": 95250.0,
+    "keterangan": ""
+  },
+  {
+    "no": 463,
+    "nama": "Venetions blinds dan vertical blinds (tirai)",
+    "satuan": "m2",
+    "harga": 95250.0,
+    "keterangan": ""
+  },
+  {
+    "no": 464,
+    "nama": "Vernis",
+    "satuan": "L",
+    "harga": 146050.0,
+    "keterangan": ""
+  },
+  {
+    "no": 465,
+    "nama": "Vynil ukuran 30cm x 30cm",
+    "satuan": "Bh",
+    "harga": 20570.0,
+    "keterangan": ""
+  },
+  {
+    "no": 466,
+    "nama": "Wallpaper",
+    "satuan": "m2",
+    "harga": 43750.0,
+    "keterangan": ""
+  },
+  {
+    "no": 467,
+    "nama": "wallpaper lebar 50 cm",
+    "satuan": "m",
+    "harga": 25000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 468,
+    "nama": "Wastafel",
+    "satuan": "Unit",
+    "harga": 380000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 469,
+    "nama": "Waterdrain",
+    "satuan": "Bh",
+    "harga": 87400.0,
+    "keterangan": ""
+  },
+  {
+    "no": 470,
+    "nama": "Waterstop lebar 150 mm",
+    "satuan": "m",
+    "harga": 92800.0,
+    "keterangan": ""
+  },
+  {
+    "no": 471,
+    "nama": "Waterstop lebar 200 mm",
+    "satuan": "m",
+    "harga": 93600.0,
+    "keterangan": ""
+  },
+  {
+    "no": 472,
+    "nama": "Waterstop lebar 230 mm - 320 mm",
+    "satuan": "m",
+    "harga": 118750.0,
+    "keterangan": ""
+  },
+  {
+    "no": 473,
+    "nama": "Chopped Strand Mat(CSM)450",
+    "satuan": "kg",
+    "harga": 34500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 474,
+    "nama": "Wover Roving (WR)600",
+    "satuan": "kg",
+    "harga": 23000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 475,
+    "nama": "Resin",
+    "satuan": "kg",
+    "harga": 40250.0,
+    "keterangan": ""
+  },
+  {
+    "no": 476,
+    "nama": "Katalis",
+    "satuan": "kg",
+    "harga": 115000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 477,
+    "nama": "Pigment White",
+    "satuan": "kg",
+    "harga": 103500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 478,
+    "nama": "Pigmen Blue",
+    "satuan": "kg",
+    "harga": 172500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 479,
+    "nama": "Talk",
+    "satuan": "zak",
+    "harga": 160000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 1,
+    "nama": "Mobile crane =< 3 ton",
+    "satuan": "Unit hari",
+    "harga": 1291500.0,
+    "keterangan": ""
+  },
+  {
+    "no": 2,
+    "nama": "Peralatan potong pipa T1/manual  (gergaji) /saw",
+    "satuan": "Hari",
+    "harga": 280800.0,
+    "keterangan": ""
+  },
+  {
+    "no": 3,
+    "nama": "Peralatan potong pipa T2/mekanik / cilinder",
+    "satuan": "Hari",
+    "harga": 767000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 4,
+    "nama": "Peralatan potong pipa T2/mekanik / cilinder saw",
+    "satuan": "Hari",
+    "harga": 767000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 5,
+    "nama": "Sewa alat Las Listrik",
+    "satuan": "Jam",
+    "harga": 150000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 6,
+    "nama": "Sewa Genset 1500 watt",
+    "satuan": "Hari",
+    "harga": 393750.0,
+    "keterangan": ""
+  },
+  {
+    "no": 7,
+    "nama": "Sewa Pompa Submersible 3m3/h",
+    "satuan": "Hari",
+    "harga": 358750.0,
+    "keterangan": ""
+  },
+  {
+    "no": 8,
+    "nama": "Sewa Tripot/Tackel & handle crane 2 T",
+    "satuan": "Hari",
+    "harga": 562280.0,
+    "keterangan": ""
+  },
+  {
+    "no": 9,
+    "nama": "Sewa crane",
+    "satuan": "Hari",
+    "harga": 1540000.0,
+    "keterangan": ""
+  },
+  {
+    "no": 10,
+    "nama": "Sewa pipe support",
+    "satuan": "Hari",
+    "harga": 396800.0,
+    "keterangan": ""
+  },
+  {
+    "no": 11,
+    "nama": "Sewa excavator type 225 kap 0,5 -1,0 m3",
+    "satuan": "Hari",
+    "harga": 1997520.0,
+    "keterangan": ""
+  },
+  {
+    "no": 12,
+    "nama": "Mesin Horizontal Direct Drilling (HDD)",
+    "satuan": "Unit hari",
+    "harga": 3500000.0,
+    "keterangan": ""
+  }
+]

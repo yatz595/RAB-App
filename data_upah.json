@@ -1,0 +1,254 @@
+[
+  {
+    "no": 1,
+    "kode": "L.01",
+    "jabatan": "Pekerja",
+    "satuan": "OH",
+    "harga": 125000.0
+  },
+  {
+    "no": 2,
+    "kode": "L.01",
+    "jabatan": "Pekerja Anyam",
+    "satuan": "OH",
+    "harga": 125000.0
+  },
+  {
+    "no": 3,
+    "kode": "L.01",
+    "jabatan": "Pekerja Pengisi Batu",
+    "satuan": "OH",
+    "harga": 125000.0
+  },
+  {
+    "no": 4,
+    "kode": "L.02",
+    "jabatan": "Tukang",
+    "satuan": "OH",
+    "harga": 150000.0
+  },
+  {
+    "no": 5,
+    "kode": "L.02",
+    "jabatan": "Tukang Gali",
+    "satuan": "OH",
+    "harga": 125000.0
+  },
+  {
+    "no": 6,
+    "kode": "L.02",
+    "jabatan": "Tukang Batu",
+    "satuan": "OH",
+    "harga": 150000.0
+  },
+  {
+    "no": 7,
+    "kode": "L.02",
+    "jabatan": "Tukang Kayu",
+    "satuan": "OH",
+    "harga": 150000.0
+  },
+  {
+    "no": 8,
+    "kode": "L.02",
+    "jabatan": "Tukang Besi",
+    "satuan": "OH",
+    "harga": 150000.0
+  },
+  {
+    "no": 9,
+    "kode": "L.02",
+    "jabatan": "Tukang Besi Konstruksi",
+    "satuan": "OH",
+    "harga": 150000.0
+  },
+  {
+    "no": 10,
+    "kode": "L.02",
+    "jabatan": "Tukang Alumunium",
+    "satuan": "OH",
+    "harga": 150000.0
+  },
+  {
+    "no": 11,
+    "kode": "L.02",
+    "jabatan": "Tukang Cat",
+    "satuan": "OH",
+    "harga": 150000.0
+  },
+  {
+    "no": 12,
+    "kode": "L.02",
+    "jabatan": "Tukang Pipa",
+    "satuan": "OH",
+    "harga": 150000.0
+  },
+  {
+    "no": 13,
+    "kode": "L.02",
+    "jabatan": "Tukang Pengayam Bronjong",
+    "satuan": "OH",
+    "harga": 150000.0
+  },
+  {
+    "no": 14,
+    "kode": "L.02",
+    "jabatan": "Tukang Tebas",
+    "satuan": "OH",
+    "harga": 125000.0
+  },
+  {
+    "no": 15,
+    "kode": "L.02",
+    "jabatan": "Tukang Vibrator",
+    "satuan": "OH",
+    "harga": 150000.0
+  },
+  {
+    "no": 16,
+    "kode": "L.02",
+    "jabatan": "Tukang Ereksi",
+    "satuan": "OH",
+    "harga": 150000.0
+  },
+  {
+    "no": 17,
+    "kode": "L.02",
+    "jabatan": "Tukang Las",
+    "satuan": "OH",
+    "harga": 150000.0
+  },
+  {
+    "no": 18,
+    "kode": "L.02",
+    "jabatan": "Tukang Las Konstruksi",
+    "satuan": "OH",
+    "harga": 150000.0
+  },
+  {
+    "no": 19,
+    "kode": "L.03",
+    "jabatan": "Kepala Tukang",
+    "satuan": "OH",
+    "harga": 165000.0
+  },
+  {
+    "no": 20,
+    "kode": "L.04",
+    "jabatan": "Mandor",
+    "satuan": "OH",
+    "harga": 170000.0
+  },
+  {
+    "no": 21,
+    "kode": "L.05",
+    "jabatan": "Juru Ukur",
+    "satuan": "OH",
+    "harga": 165000.0
+  },
+  {
+    "no": 22,
+    "kode": "L.06",
+    "jabatan": "Pembantu Juru Ukur",
+    "satuan": "OH",
+    "harga": 165000.0
+  },
+  {
+    "no": 23,
+    "kode": "L.07",
+    "jabatan": "Ahli Alat Berat ( Mekanik )",
+    "satuan": "OH",
+    "harga": 165000.0
+  },
+  {
+    "no": 24,
+    "kode": "L.08",
+    "jabatan": "Operator Alat Berat",
+    "satuan": "OH",
+    "harga": 165000.0
+  },
+  {
+    "no": 25,
+    "kode": "L.09",
+    "jabatan": "Pembantu Operator",
+    "satuan": "OH",
+    "harga": 148500.0
+  },
+  {
+    "no": 26,
+    "kode": "L.08",
+    "jabatan": "Operator Alat Pipa",
+    "satuan": "OH",
+    "harga": 165000.0
+  },
+  {
+    "no": 27,
+    "kode": "L.10",
+    "jabatan": "Sopir Truck",
+    "satuan": "OH",
+    "harga": 165000.0
+  },
+  {
+    "no": 28,
+    "kode": "L.11",
+    "jabatan": "Kenek Truk",
+    "satuan": "OH",
+    "harga": 165000.0
+  },
+  {
+    "no": 29,
+    "kode": "L.12",
+    "jabatan": "Penjaga Malam",
+    "satuan": "OH",
+    "harga": 165000.0
+  },
+  {
+    "no": 30,
+    "kode": "L.13",
+    "jabatan": "Juru Gambar (Drafter)",
+    "satuan": "OH",
+    "harga": 165000.0
+  },
+  {
+    "no": 31,
+    "kode": "L.15",
+    "jabatan": "Design Engineer",
+    "satuan": "OH",
+    "harga": 165000.0
+  },
+  {
+    "no": 32,
+    "kode": "L.16",
+    "jabatan": "Operator Printer/Plotter",
+    "satuan": "OH",
+    "harga": 165000.0
+  },
+  {
+    "no": 33,
+    "kode": "L.08",
+    "jabatan": "Operator crane",
+    "satuan": "OH",
+    "harga": 165000.0
+  },
+  {
+    "no": 34,
+    "kode": "L.09",
+    "jabatan": "Pembantu operator crane",
+    "satuan": "OH",
+    "harga": 148500.0
+  },
+  {
+    "no": 35,
+    "kode": "",
+    "jabatan": "Bor Master",
+    "satuan": "OH",
+    "harga": 250000.0
+  },
+  {
+    "no": 36,
+    "kode": "",
+    "jabatan": "Operator Mesin Bor",
+    "satuan": "OH",
+    "harga": 91700.0
+  }
+]
